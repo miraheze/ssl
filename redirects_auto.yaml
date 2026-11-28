@@ -2376,6 +2376,12 @@ junxionswiki_autoredirect:
   redirect: junxions.wiki
   sslname: miraheze-origin-cert
   url: junxions.miraheze.org
+justinvacomicswiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-11-28T16:00:19.528587+00:00'
+  redirect: wiki.justinvacomics.com
+  sslname: miraheze-origin-cert
+  url: justinvacomics.miraheze.org
 kagagawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
