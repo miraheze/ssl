@@ -806,6 +806,11 @@ cyberlawwiki_autoredirect:
   redirect: cyberlaw.ccdcoe.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+daranniwiki_autoredirect:
+  url: daranni.miraheze.org
+  redirect: daranni.shivaswolke.de
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 nbdbwiki_autoredirect:
   url: nbdb.miraheze.org
   redirect: data.nonbinary.wiki
