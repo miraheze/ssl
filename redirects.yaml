@@ -1771,6 +1771,11 @@ mysticawikiwiki_autoredirect:
   redirect: mysticawiki.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+mythologenyawiki_autoredirect:
+  url: mythologenya.miraheze.org
+  redirect: mythologenya.org
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 n64wiki_autoredirect:
   url: n64.miraheze.org
   redirect: n64brew.dev
