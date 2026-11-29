@@ -3476,6 +3476,11 @@ jsalwiki_autoredirect:
   redirect: wiki.jsal.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+justinvacomicswiki_autoredirect:
+  url: justinvacomics.miraheze.org
+  redirect: wiki.justinvacomics.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 kwiki_autoredirect:
   url: k.miraheze.org
   redirect: wiki.k-language.dev
