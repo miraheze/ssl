@@ -77,12 +77,6 @@ commonswikiwiki:
   sslname: miraheze-origin-cert
   ca: Cloudflare
   hsts: strict
-comnumthwiki:
-  url: cnt.miraheze.org
-  redirect: combinatorialnumbertheory.miraheze.org
-  sslname: miraheze-origin-cert
-  ca: Cloudflare
-  hsts: strict
 portalsofphereoncomredir:
   url: portalsofphereon.com
   redirect: www.portalsofphereon.com
@@ -278,18 +272,6 @@ japanesefeaturephones_redirect:
   sslname: miraheze-origin-cert
   ca: Cloudflare
   hsts: strict
-inext_redirect:
-  url: inext.miraheze.org
-  redirect: inextandkaylaandrachelverse.miraheze.org
-  sslname: miraheze-origin-cert
-  ca: Cloudflare
-  hsts: strict
-kaylaandrachel_redirect:
-  url: kaylaandrachel.miraheze.org
-  redirect: inextandkaylaandrachelverse.miraheze.org
-  sslname: miraheze-origin-cert
-  ca: Cloudflare
-  hsts: strict
 gundamwikitide:
   url: gundam.wikitide.com
   redirect: gwiki.miraheze.org
@@ -371,6 +353,12 @@ robloxblocktaleswiki_redirect:
 infinitecultivationworldwiki_redirect:
   url: infinitecultivationworld.miraheze.org
   redirect: cultivationworld.miraheze.org
+  sslname: miraheze-origin-cert
+  ca: Cloudflare
+  hsts: strict
+reversebridgerobloxwiki_redirect:
+  url: reversebridgeroblox.miraheze.org
+  redirect: reversebridge.miraheze.org
   sslname: miraheze-origin-cert
   ca: Cloudflare
   hsts: strict
