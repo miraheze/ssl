@@ -1146,6 +1146,12 @@ deanzacollegewiki_autoredirect:
   redirect: deanza.wiki
   sslname: miraheze-origin-cert
   url: deanzacollege.miraheze.org
+dedoorswiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-02T19:30:20.082913+00:00'
+  redirect: de.doorsgame.wiki
+  sslname: miraheze-origin-cert
+  url: dedoors.miraheze.org
 deepspiritwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
