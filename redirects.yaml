@@ -839,11 +839,6 @@ dlfmwiki_autoredirect:
   redirect: dlfm-wiki.top
   ca: Cloudflare
   sslname: miraheze-origin-cert
-ben3coderwiki_autoredirect:
-  url: ben3coder.miraheze.org
-  redirect: docs.ben3coder.dev
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 dogonlinedotnetwikiwiki_autoredirect:
   url: dogonlinedotnetwiki.miraheze.org
   redirect: dogonline.wiki
@@ -1147,11 +1142,6 @@ fischwiki_autoredirect:
 fnafmwwiki_autoredirect:
   url: fnafmw.miraheze.org
   redirect: fnafmw.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-foolishmodwiki_autoredirect:
-  url: foolishmod.miraheze.org
-  redirect: foolish.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
 forecastingwiki_autoredirect:
@@ -2022,11 +2012,6 @@ placewikiwiki_autoredirect:
 playtimewithpercywiki_autoredirect:
   url: playtimewithpercy.miraheze.org
   redirect: playtimewithpercy.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-politiklabwiki_autoredirect:
-  url: politiklab.miraheze.org
-  redirect: politiklab.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
 pouwiki_autoredirect:
@@ -3562,11 +3547,6 @@ lswwiki_autoredirect:
 limaruwiki_autoredirect:
   url: limaru.miraheze.org
   redirect: wiki.limaru.net
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-liophexwiki_autoredirect:
-  url: liophex.miraheze.org
-  redirect: wiki.liophex.net
   ca: Cloudflare
   sslname: miraheze-origin-cert
 newworldswiki_autoredirect:

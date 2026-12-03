@@ -462,12 +462,6 @@ beforeiplaywiki_autoredirect:
   redirect: beforeiplay.com
   sslname: miraheze-origin-cert
   url: beforeiplay.miraheze.org
-ben3coderwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: docs.ben3coder.dev
-  sslname: miraheze-origin-cert
-  url: ben3coder.miraheze.org
 betonogradwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
@@ -1770,12 +1764,6 @@ foodnotbombswiki_autoredirect:
   redirect: www.foodnotbombs.wiki
   sslname: miraheze-origin-cert
   url: foodnotbombs.miraheze.org
-foolishmodwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-08-20T01:29:15.436093+00:00'
-  redirect: foolish.wiki
-  sslname: miraheze-origin-cert
-  url: foolishmod.miraheze.org
 forecastingwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -2640,12 +2628,6 @@ lindyuniversewiki_autoredirect:
   redirect: www.lindyuniverse.org
   sslname: miraheze-origin-cert
   url: lindyuniverse.miraheze.org
-liophexwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.liophex.net
-  sslname: miraheze-origin-cert
-  url: liophex.miraheze.org
 longlivethecallwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-25T04:00:17.026112+00:00'
@@ -3624,12 +3606,6 @@ podilwiki_autoredirect:
   redirect: wiki.prekols.com
   sslname: miraheze-origin-cert
   url: podil.miraheze.org
-politiklabwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: politiklab.org
-  sslname: miraheze-origin-cert
-  url: politiklab.miraheze.org
 polskimappingwikiwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-29T23:30:14.060266+00:00'
