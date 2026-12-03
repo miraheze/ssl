@@ -2574,6 +2574,11 @@ undergroundvictoriawiki_autoredirect:
   redirect: victoriawiki.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+vintageanimatronicswiki_autoredirect:
+  url: vintageanimatronics.miraheze.org
+  redirect: vintageanimatronics.ratdykes.online
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 visewiki_autoredirect:
   url: vise.miraheze.org
   redirect: vise.dayid.org
