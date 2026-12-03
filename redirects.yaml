@@ -3094,11 +3094,6 @@ stepanovwiki_autoredirect:
   redirect: wiki.dstepanov.info
   ca: Cloudflare
   sslname: miraheze-origin-cert
-bangunwiki_autoredirect:
-  url: bangun.miraheze.org
-  redirect: wiki.dwx.my.id
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 earpiercingswiki_autoredirect:
   url: earpiercings.miraheze.org
   redirect: wiki.earpiercings.gay

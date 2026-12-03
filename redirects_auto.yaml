@@ -414,12 +414,6 @@ balloonfightwiki_autoredirect:
   redirect: www.balloonfightwiki.org
   sslname: miraheze-origin-cert
   url: balloonfight.miraheze.org
-bangunwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.dwx.my.id
-  sslname: miraheze-origin-cert
-  url: bangun.miraheze.org
 basealterhumainewiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
