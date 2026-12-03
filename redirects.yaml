@@ -809,6 +809,11 @@ dataforaiwiki_autoredirect:
   redirect: datasharingwiki.ceimia.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+dedoorswiki_autoredirect:
+  url: dedoors.miraheze.org
+  redirect: de.doorsgame.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 deadmau5wiki_autoredirect:
   url: deadmau5.miraheze.org
   redirect: deadmau5.wiki
