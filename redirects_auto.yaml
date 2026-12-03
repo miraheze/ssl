@@ -5352,6 +5352,12 @@ xomniwiki_autoredirect:
   redirect: xomnipedia.org
   sslname: miraheze-origin-cert
   url: xomni.miraheze.org
+xtokyowiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-03T00:00:22.914150+00:00'
+  redirect: wiki.x-tokyo.net
+  sslname: miraheze-origin-cert
+  url: xtokyo.miraheze.org
 yahya2wiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
