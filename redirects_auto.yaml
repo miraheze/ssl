@@ -3660,6 +3660,12 @@ prisonmcwiki_autoredirect:
   redirect: wiki.prison-mc.com
   sslname: miraheze-origin-cert
   url: prisonmc.miraheze.org
+projecawiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-04T19:00:19.047583+00:00'
+  redirect: wiki.proje.ca
+  sslname: miraheze-origin-cert
+  url: projeca.miraheze.org
 projectalterrawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
