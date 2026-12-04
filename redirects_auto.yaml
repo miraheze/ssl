@@ -978,12 +978,6 @@ createthirdplaceswiki_autoredirect:
   redirect: wiki.createthirdplaces.org
   sslname: miraheze-origin-cert
   url: createthirdplaces.miraheze.org
-creaturawiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.creaturathegame.com
-  sslname: miraheze-origin-cert
-  url: creatura.miraheze.org
 criticalstasiswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'

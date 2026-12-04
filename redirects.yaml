@@ -2974,11 +2974,6 @@ createthirdplaceswiki_autoredirect:
   redirect: wiki.createthirdplaces.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-creaturawiki_autoredirect:
-  url: creatura.miraheze.org
-  redirect: wiki.creaturathegame.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 crystalcorewiki_autoredirect:
   url: crystalcore.miraheze.org
   redirect: wiki.crystalcore.cc
