@@ -2944,11 +2944,6 @@ ecoconsumptionwiki_autoredirect:
   redirect: wiki.conscious.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
-continentalmcwiki_autoredirect:
-  url: continentalmc.miraheze.org
-  redirect: wiki.continental-mc.net
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 coolstationwiki_autoredirect:
   url: coolstation.miraheze.org
   redirect: wiki.coolstation.space
