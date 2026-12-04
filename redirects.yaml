@@ -4429,6 +4429,11 @@ wudangpaiwiki_autoredirect:
   redirect: wiki.wudang-pai.es
   ca: Cloudflare
   sslname: miraheze-origin-cert
+xtokyowiki_autoredirect:
+  url: xtokyo.miraheze.org
+  redirect: wiki.x-tokyo.net
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 spielzeugwinkelwiki_autoredirect:
   url: spielzeugwinkel.miraheze.org
   redirect: wiki.xn--mnnelpedia-q5a.de
