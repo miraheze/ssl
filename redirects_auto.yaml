@@ -204,6 +204,12 @@ animelegacywiki_autoredirect:
   redirect: wiki.anime-legacy.com
   sslname: miraheze-origin-cert
   url: animelegacy.miraheze.org
+animelinerwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-04T06:30:24.613373+00:00'
+  redirect: wiki.animeliner.com
+  sslname: miraheze-origin-cert
+  url: animeliner.miraheze.org
 animeoverloadwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
