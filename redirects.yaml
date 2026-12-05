@@ -3874,6 +3874,11 @@ projectcolumbiawiki_autoredirect:
   redirect: wiki.projc.cc
   ca: Cloudflare
   sslname: miraheze-origin-cert
+projecawiki_autoredirect:
+  url: projeca.miraheze.org
+  redirect: wiki.proje.ca
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 projectdiablo2wiki_autoredirect:
   url: projectdiablo2.miraheze.org
   redirect: wiki.projectdiablo2.com
