@@ -1249,11 +1249,6 @@ archiopediagrcwiki_autoredirect:
   redirect: grc.repository.archiopedia.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-greekgameswikiwiki_autoredirect:
-  url: greekgameswiki.miraheze.org
-  redirect: greekgameswiki.waragergarde.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 garamondresearchfacilitywiki_autoredirect:
   url: garamondresearchfacility.miraheze.org
   redirect: grfwiki.intellixcorp.net

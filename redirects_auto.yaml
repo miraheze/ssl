@@ -1956,12 +1956,6 @@ greatphermesiawiki_autoredirect:
   redirect: wiki.greatphermesia.com
   sslname: miraheze-origin-cert
   url: greatphermesia.miraheze.org
-greekgameswikiwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: greekgameswiki.waragergarde.com
-  sslname: miraheze-origin-cert
-  url: greekgameswiki.miraheze.org
 grottocenterwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
