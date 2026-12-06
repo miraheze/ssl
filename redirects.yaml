@@ -4644,11 +4644,6 @@ cypherwiki_autoredirect:
   redirect: www.cypherintl.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-cznexuswiki_autoredirect:
-  url: cznexus.miraheze.org
-  redirect: www.cznexus.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 oneclickerwiki_autoredirect:
   url: oneclicker.miraheze.org
   redirect: www.dfclicker.wiki

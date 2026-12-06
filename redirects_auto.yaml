@@ -1068,12 +1068,6 @@ czekoladacraftwiki_autoredirect:
   redirect: wiki.czekoladacraft.pl
   sslname: miraheze-origin-cert
   url: czekoladacraft.miraheze.org
-cznexuswiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: www.cznexus.com
-  sslname: miraheze-origin-cert
-  url: cznexus.miraheze.org
 daisansekaiwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
