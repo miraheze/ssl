@@ -1074,11 +1074,6 @@ falcomwiki_autoredirect:
   redirect: falcom.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
-fanfikwiki_autoredirect:
-  url: fanfik.miraheze.org
-  redirect: fanfik.fanpedia.pl
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 fanpediawiki_autoredirect:
   url: fanpedia.miraheze.org
   redirect: fanonpedia.com

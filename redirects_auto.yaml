@@ -1626,12 +1626,6 @@ falkreachwiki_autoredirect:
   redirect: wiki.falkreach.com
   sslname: miraheze-origin-cert
   url: falkreach.miraheze.org
-fanfikwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: fanfik.fanpedia.pl
-  sslname: miraheze-origin-cert
-  url: fanfik.miraheze.org
 fanpediawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
