@@ -1692,12 +1692,6 @@ fischwiki_autoredirect:
   redirect: fischipedia.org
   sslname: miraheze-origin-cert
   url: fisch.miraheze.org
-fishingmcwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-24T18:00:16.504866+00:00'
-  redirect: wiki.fishingmc.org
-  sslname: miraheze-origin-cert
-  url: fishingmc.miraheze.org
 fishwikiwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -1722,12 +1716,6 @@ flezardwiki_autoredirect:
   redirect: wiki.flezard.dev
   sslname: miraheze-origin-cert
   url: flezard.miraheze.org
-fluxdeveloperswiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.fluxstuff.org
-  sslname: miraheze-origin-cert
-  url: fluxdevelopers.miraheze.org
 fnafmwwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'

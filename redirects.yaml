@@ -3199,11 +3199,6 @@ fictionaltechwiki_autoredirect:
   redirect: wiki.fictionaltechexchange.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-fishingmcwiki_autoredirect:
-  url: fishingmc.miraheze.org
-  redirect: wiki.fishingmc.org
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 flamebournesmpwiki_autoredirect:
   url: flamebournesmp.miraheze.org
   redirect: wiki.flamebournesmp.com
@@ -3212,11 +3207,6 @@ flamebournesmpwiki_autoredirect:
 flezardwiki_autoredirect:
   url: flezard.miraheze.org
   redirect: wiki.flezard.dev
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-fluxdeveloperswiki_autoredirect:
-  url: fluxdevelopers.miraheze.org
-  redirect: wiki.fluxstuff.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
 fogwiki_autoredirect:
