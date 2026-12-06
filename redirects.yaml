@@ -3369,11 +3369,6 @@ histolauncherwiki_autoredirect:
   redirect: wiki.histolauncher.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-hrlwiki_autoredirect:
-  url: hrl.miraheze.org
-  redirect: wiki.historicracing.cc
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 historijawiki_autoredirect:
   url: historija.miraheze.org
   redirect: wiki.historija.site

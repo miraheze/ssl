@@ -2118,12 +2118,6 @@ hoopsandyoyowiki_autoredirect:
   redirect: wiki.piddles.net
   sslname: miraheze-origin-cert
   url: hoopsandyoyo.miraheze.org
-hrlwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.historicracing.cc
-  sslname: miraheze-origin-cert
-  url: hrl.miraheze.org
 hsckwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-10-18T08:30:16.667165+00:00'
