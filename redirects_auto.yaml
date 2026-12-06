@@ -2190,12 +2190,6 @@ insideearthwiki_autoredirect:
   redirect: wiki.insideearth.info
   sslname: miraheze-origin-cert
   url: insideearth.miraheze.org
-interbellumwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.interbellum.xyz
-  sslname: miraheze-origin-cert
-  url: interbellum.miraheze.org
 intersexwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
