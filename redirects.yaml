@@ -1774,11 +1774,6 @@ nikki1wiki_autoredirect:
   redirect: nikki1.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
-nimbynetworkwiki_autoredirect:
-  url: nimbynetwork.miraheze.org
-  redirect: nimby.connie.moe
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 nlxlivingwiki_autoredirect:
   url: nlxliving.miraheze.org
   redirect: nl.xliving.org
