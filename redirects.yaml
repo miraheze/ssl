@@ -2184,11 +2184,6 @@ sdiywikiwiki_autoredirect:
   redirect: sdiy.info
   ca: Cloudflare
   sslname: miraheze-origin-cert
-seildirectorywiki_autoredirect:
-  url: seildirectory.miraheze.org
-  redirect: seildirectory.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 serinwiki_autoredirect:
   url: serin.miraheze.org
   redirect: serin.wiki
