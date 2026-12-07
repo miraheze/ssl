@@ -2862,12 +2862,6 @@ mockgovernmentswiki_autoredirect:
   redirect: mockgovernments.com
   sslname: miraheze-origin-cert
   url: mockgovernments.miraheze.org
-mocowiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: moco.wiki
-  sslname: miraheze-origin-cert
-  url: moco.miraheze.org
 moddedminecraftwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -2904,12 +2898,6 @@ monsterboundwiki_autoredirect:
   redirect: monsterboundwiki.com
   sslname: miraheze-origin-cert
   url: monsterbound.miraheze.org
-monsterbrothelwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.monsterbrothel.com
-  sslname: miraheze-origin-cert
-  url: monsterbrothel.miraheze.org
 monsterpatchwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
