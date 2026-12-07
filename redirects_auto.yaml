@@ -3618,12 +3618,6 @@ projectcolumbiawiki_autoredirect:
   redirect: wiki.projc.cc
   sslname: miraheze-origin-cert
   url: projectcolumbia.miraheze.org
-projectcqcwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.originsreimagined.com
-  sslname: miraheze-origin-cert
-  url: projectcqc.miraheze.org
 projectdiablo2wiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
