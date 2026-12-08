@@ -2778,6 +2778,12 @@ metacraftwiki_autoredirect:
   redirect: wiki.metacraft.nu
   sslname: miraheze-origin-cert
   url: metacraft.miraheze.org
+mhcwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-08T03:30:18.352187+00:00'
+  redirect: wiki.mhc.mazeline.top
+  sslname: miraheze-origin-cert
+  url: mhc.miraheze.org
 midnightburgerwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
