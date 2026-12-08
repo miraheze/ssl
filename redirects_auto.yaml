@@ -4722,12 +4722,6 @@ translatesciencewiki_autoredirect:
   redirect: wiki.translatescience.org
   sslname: miraheze-origin-cert
   url: translatescience.miraheze.org
-traumawiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.traumaguidelines.com
-  sslname: miraheze-origin-cert
-  url: trauma.miraheze.org
 trickcalwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
