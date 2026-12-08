@@ -2434,6 +2434,11 @@ tuinrangerswiki_autoredirect:
   redirect: tuinrangers.erwin.me
   ca: Cloudflare
   sslname: miraheze-origin-cert
+turbojugendwiki_autoredirect:
+  url: turbojugend.miraheze.org
+  redirect: turbojugend.beer
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 tuscriaturaswiki_autoredirect:
   url: tuscriaturas.miraheze.org
   redirect: tuscriaturas.com
