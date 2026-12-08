@@ -1830,6 +1830,12 @@ galaxypediawiki_autoredirect:
   redirect: wiki.galaxy.casa
   sslname: miraheze-origin-cert
   url: galaxypedia.miraheze.org
+gamebwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-08T17:00:24.802623+00:00'
+  redirect: gameb.wiki
+  sslname: miraheze-origin-cert
+  url: gameb.miraheze.org
 ganderunionwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
