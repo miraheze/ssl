@@ -2364,6 +2364,11 @@ thelonsdalebattalionwiki_autoredirect:
   redirect: thelonsdalebattalion.co.uk
   ca: Cloudflare
   sslname: miraheze-origin-cert
+themidnightwiki_autoredirect:
+  url: themidnight.miraheze.org
+  redirect: themidnight.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 theologywiki_autoredirect:
   url: theology.miraheze.org
   redirect: theology.wrestlingwithunicorns.com
