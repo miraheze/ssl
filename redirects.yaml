@@ -4879,8 +4879,3 @@ zvhwiki_autoredirect:
   redirect: zombies-vs-humans.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
-zomvilleswiki_autoredirect:
-  url: zomvilles.miraheze.org
-  redirect: zomvilles.pixiemeta.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert

@@ -5370,12 +5370,6 @@ zoarialmovieswiki_autoredirect:
   redirect: zoarialmovies.org
   sslname: miraheze-origin-cert
   url: zoarialmovies.miraheze.org
-zomvilleswiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: zomvilles.pixiemeta.com
-  sslname: miraheze-origin-cert
-  url: zomvilles.miraheze.org
 zonacerowikiwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-28T23:00:14.353013+00:00'
