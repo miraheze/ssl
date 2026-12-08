@@ -664,11 +664,6 @@ caverncrusherwiki_autoredirect:
   redirect: caverncrusher.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
-celestewiki_autoredirect:
-  url: celeste.miraheze.org
-  redirect: celeste.ink
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 cgwiki_autoredirect:
   url: cg.miraheze.org
   redirect: cg.songngu.xyz
