@@ -4774,11 +4774,6 @@ tintinpediawiki_autoredirect:
   redirect: www.tintinpedia.fr
   ca: Cloudflare
   sslname: miraheze-origin-cert
-twistwoodtaleswiki_autoredirect:
-  url: twistwoodtales.miraheze.org
-  redirect: www.twistwoodtales.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 uebusaitowiki_autoredirect:
   url: uebusaito.miraheze.org
   redirect: www.uebusaito.wiki

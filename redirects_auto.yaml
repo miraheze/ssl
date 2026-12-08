@@ -4794,12 +4794,6 @@ twilightstrugglewiki_autoredirect:
   redirect: twilightstruggle.wiki
   sslname: miraheze-origin-cert
   url: twilightstruggle.miraheze.org
-twistwoodtaleswiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: www.twistwoodtales.wiki
-  sslname: miraheze-origin-cert
-  url: twistwoodtales.miraheze.org
 typeswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-11-17T19:00:23.831986+00:00'
