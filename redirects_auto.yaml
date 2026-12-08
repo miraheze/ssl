@@ -4878,12 +4878,6 @@ urgrasswiki_autoredirect:
   redirect: urgwiki.fatstupid.top
   sslname: miraheze-origin-cert
   url: urgrass.miraheze.org
-uscoderxusawiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: uscode.rxusalegal.com
-  sslname: miraheze-origin-cert
-  url: uscoderxusa.miraheze.org
 ussewiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'

@@ -2489,11 +2489,6 @@ urgrasswiki_autoredirect:
   redirect: urgwiki.fatstupid.top
   ca: Cloudflare
   sslname: miraheze-origin-cert
-uscoderxusawiki_autoredirect:
-  url: uscoderxusa.miraheze.org
-  redirect: uscode.rxusalegal.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 utaitewiki_autoredirect:
   url: utaite.miraheze.org
   redirect: utaite.wiki
