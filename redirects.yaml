@@ -1199,6 +1199,11 @@ galacticwiki_autoredirect:
   redirect: galaxypedia.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+gamebwiki_autoredirect:
+  url: gameb.miraheze.org
+  redirect: gameb.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 gdlywiki_autoredirect:
   url: gdly.miraheze.org
   redirect: gdly.msj.com.ly
