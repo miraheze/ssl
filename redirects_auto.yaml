@@ -4008,6 +4008,12 @@ scalesoffatewiki_autoredirect:
   redirect: wiki.scalesoffate.com
   sslname: miraheze-origin-cert
   url: scalesoffate.miraheze.org
+scpcbwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-09T13:00:25.747141+00:00'
+  redirect: scpcb.wiki
+  sslname: miraheze-origin-cert
+  url: scpcb.miraheze.org
 scpfoundationwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-25T12:30:14.288613+00:00'
