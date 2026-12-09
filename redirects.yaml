@@ -3549,6 +3549,11 @@ metacraftwiki_autoredirect:
   redirect: wiki.metacraft.nu
   ca: Cloudflare
   sslname: miraheze-origin-cert
+mhcwiki_autoredirect:
+  url: mhc.miraheze.org
+  redirect: wiki.mhc.mazeline.top
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 minedorfwiki_autoredirect:
   url: minedorf.miraheze.org
   redirect: wiki.minedorf.com
