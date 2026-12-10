@@ -2082,6 +2082,12 @@ hivesocietywiki_autoredirect:
   redirect: beeble.hivesocietyimprov.com
   sslname: miraheze-origin-cert
   url: hivesociety.miraheze.org
+hjwtwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-10T03:30:18.210935+00:00'
+  redirect: wiki.heyjameswatchthis.com
+  sslname: miraheze-origin-cert
+  url: hjwt.miraheze.org
 holodoriwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-20T18:00:24.590522+00:00'
