@@ -4098,6 +4098,12 @@ serinwiki_autoredirect:
   redirect: serin.wiki
   sslname: miraheze-origin-cert
   url: serin.miraheze.org
+seyblewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-10T06:00:22.215942+00:00'
+  redirect: wiki.seyble.com
+  sslname: miraheze-origin-cert
+  url: seyble.miraheze.org
 sfacgnwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
