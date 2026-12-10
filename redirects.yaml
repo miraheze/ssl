@@ -2169,6 +2169,11 @@ superblox64wiki_autoredirect:
   redirect: sb64.conecorp.cc
   ca: Cloudflare
   sslname: miraheze-origin-cert
+scpcbwiki_autoredirect:
+  url: scpcb.miraheze.org
+  redirect: scpcb.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 scribblepediawiki_autoredirect:
   url: scribblepedia.miraheze.org
   redirect: scribblepedia.ink
