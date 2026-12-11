@@ -2922,6 +2922,12 @@ mortiawiki_autoredirect:
   redirect: wikiofmortia.powerikun.com
   sslname: miraheze-origin-cert
   url: mortia.miraheze.org
+mpcwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-11T03:00:19.334916+00:00'
+  redirect: minecraftprisoncommunity.com
+  sslname: miraheze-origin-cert
+  url: mpc.miraheze.org
 mskradcuwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
