@@ -3989,6 +3989,11 @@ centralmacatubawiki_autoredirect:
   redirect: wiki.servicos.centralmacatuba.dpdns.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+seyblewiki_autoredirect:
+  url: seyble.miraheze.org
+  redirect: wiki.seyble.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 sfothrwiki_autoredirect:
   url: sfothr.miraheze.org
   redirect: wiki.sfothr.com
