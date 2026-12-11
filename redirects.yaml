@@ -3354,6 +3354,11 @@ hexagonwiki_autoredirect:
   redirect: wiki.hexagon.pw
   ca: Cloudflare
   sslname: miraheze-origin-cert
+hjwtwiki_autoredirect:
+  url: hjwt.miraheze.org
+  redirect: wiki.heyjameswatchthis.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 histolauncherwiki_autoredirect:
   url: histolauncher.miraheze.org
   redirect: wiki.histolauncher.org
