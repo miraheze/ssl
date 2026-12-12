@@ -1659,6 +1659,11 @@ minawiki_autoredirect:
   redirect: mina.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+mpcwiki_autoredirect:
+  url: mpc.miraheze.org
+  redirect: minecraftprisoncommunity.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 minersworldwiki_autoredirect:
   url: minersworld.miraheze.org
   redirect: minersworld.wiki
