@@ -720,6 +720,12 @@ celaronmcwiki_autoredirect:
   redirect: wiki.celarionmc.com
   sslname: miraheze-origin-cert
   url: celaronmc.miraheze.org
+celestewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-12T01:30:17.796073+00:00'
+  redirect: celestegame.wiki
+  sslname: miraheze-origin-cert
+  url: celeste.miraheze.org
 centralmacatubawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-10-24T01:30:18.994821+00:00'
