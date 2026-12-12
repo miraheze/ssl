@@ -3942,6 +3942,12 @@ ruanimalroyalewiki_autoredirect:
   redirect: ru.wiki.animalroyale.com
   sslname: miraheze-origin-cert
   url: ruanimalroyale.miraheze.org
+rudoorswikiwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-12T17:30:20.891157+00:00'
+  redirect: ru.doorsgame.wiki
+  sslname: miraheze-origin-cert
+  url: rudoorswiki.miraheze.org
 runawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
