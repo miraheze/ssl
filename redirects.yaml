@@ -3834,11 +3834,6 @@ podilwiki_autoredirect:
   redirect: wiki.prekols.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
-prisonmcwiki_autoredirect:
-  url: prisonmc.miraheze.org
-  redirect: wiki.prison-mc.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 projectcolumbiawiki_autoredirect:
   url: projectcolumbia.miraheze.org
   redirect: wiki.projc.cc
