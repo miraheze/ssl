@@ -2159,6 +2159,11 @@ countryhumanswikiruwiki_autoredirect:
   redirect: ru.countryhumans.polandball.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+rudoorswikiwiki_autoredirect:
+  url: rudoorswiki.miraheze.org
+  redirect: ru.doorsgame.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 russianmappingwikiwiki_autoredirect:
   url: russianmappingwiki.miraheze.org
   redirect: ru.mappingwiki.org
