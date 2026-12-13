@@ -1332,6 +1332,12 @@ eastbunnyhopwiki_autoredirect:
   redirect: wiki.bunnyscouts.net
   sslname: miraheze-origin-cert
   url: eastbunnyhop.miraheze.org
+eastwikiwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-13T02:30:18.153412+00:00'
+  redirect: wiki.1314.forum
+  sslname: miraheze-origin-cert
+  url: eastwiki.miraheze.org
 eatonrecoverywiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -2892,6 +2898,12 @@ modernbetawiki_autoredirect:
   redirect: wiki.modernbeta.org
   sslname: miraheze-origin-cert
   url: modernbeta.miraheze.org
+modesofdiscoursewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-13T02:30:18.153412+00:00'
+  redirect: modesofdiscourse.com
+  sslname: miraheze-origin-cert
+  url: modesofdiscourse.miraheze.org
 moldavicawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-01T20:00:17.245542+00:00'
