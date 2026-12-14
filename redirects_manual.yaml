@@ -209,6 +209,11 @@ wwwmwcosmoscom:
   redirect: 'mwcosmos.com'
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
+soulframeruwiki_old:
+  url: 'wiki.soulframeru.com'
+  redirect: 'soulframeru.wiki'
+  sslname: 'miraheze-origin-cert'
+  ca: 'Cloudflare'
 # *.miraheze.org/*.wikitide.org to wiki custom domains redirects
 # Removed due to T15283
 # Entries that involve wikitide.org or has other manual redirect entries (e.g. www) are kept
@@ -236,6 +241,11 @@ itemasylumwiki:
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
   hsts: 'strict'
+soulframeruwiki:
+  url: 'soulframeru.miraheze.org'
+  redirect: 'soulframeru.wiki'
+  sslname: 'miraheze-origin-cert'
+  ca: 'Cloudflare'
 # *.miraheze.org to *.miraheze.org wiki redirects
 wwwredirect:
   url: 'www.miraheze.org'
