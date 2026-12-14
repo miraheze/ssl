@@ -1704,6 +1704,11 @@ moddedminecraftwiki_autoredirect:
   redirect: moddedminecraft.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+modesofdiscoursewiki_autoredirect:
+  url: modesofdiscourse.miraheze.org
+  redirect: modesofdiscourse.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 moldavicawiki_autoredirect:
   url: moldavica.miraheze.org
   redirect: moldavica.org
@@ -2622,6 +2627,11 @@ wherewindsmeetwiki_autoredirect:
 whynotwiki_autoredirect:
   url: whynot.miraheze.org
   redirect: whynot.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
+eastwikiwiki_autoredirect:
+  url: eastwiki.miraheze.org
+  redirect: wiki.1314.forum
   ca: Cloudflare
   sslname: miraheze-origin-cert
 18tripwiki_autoredirect:
