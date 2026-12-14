@@ -2489,6 +2489,11 @@ tuscriaturaswiki_autoredirect:
   redirect: tuscriaturas.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+tvdinnerswiki_autoredirect:
+  url: tvdinners.miraheze.org
+  redirect: tvdinners.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 twilightstrugglewiki_autoredirect:
   url: twilightstruggle.miraheze.org
   redirect: twilightstruggle.wiki
