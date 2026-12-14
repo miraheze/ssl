@@ -207,6 +207,11 @@ wwwmwcosmoscom:
   redirect: mwcosmos.com
   sslname: miraheze-origin-cert
   ca: Cloudflare
+soulframeruwiki_old:
+  url: wiki.soulframeru.com
+  redirect: soulframeru.wiki
+  sslname: miraheze-origin-cert
+  ca: Cloudflare
 allthetropeswiki:
   url: allthetropes.miraheze.org
   redirect: allthetropes.org
@@ -230,6 +235,11 @@ itemasylumwiki:
   sslname: miraheze-origin-cert
   ca: Cloudflare
   hsts: strict
+soulframeruwiki:
+  url: soulframeru.miraheze.org
+  redirect: soulframeru.wiki
+  sslname: miraheze-origin-cert
+  ca: Cloudflare
 wwwredirect:
   url: www.miraheze.org
   redirect: miraheze.org
@@ -4067,11 +4077,6 @@ solarconquestwiki_autoredirect:
 unleashedspeedrunningwiki_autoredirect:
   url: unleashedspeedrunning.miraheze.org
   redirect: wiki.sonicunleashed.org
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-soulframeruwiki_autoredirect:
-  url: soulframeru.miraheze.org
-  redirect: wiki.soulframeru.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
 ss13plwiki_autoredirect:
