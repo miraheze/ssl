@@ -324,12 +324,6 @@ arrelwiki_autoredirect:
   redirect: arrel.wiki
   sslname: miraheze-origin-cert
   url: arrel.miraheze.org
-ashishdeepwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-12-17T15:00:32.137460+00:00'
-  redirect: yeshugeets.site
-  sslname: miraheze-origin-cert
-  url: ashishdeep.miraheze.org
 asteraonlinewiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-19T09:30:17.565391+00:00'
