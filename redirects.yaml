@@ -3574,6 +3574,11 @@ masrawiki_autoredirect:
   redirect: wiki.ma-sra.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+maniawiki_autoredirect:
+  url: mania.miraheze.org
+  redirect: wiki.mania.us.ci
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 senrishrinewiki_autoredirect:
   url: senrishrine.miraheze.org
   redirect: wiki.maribelhearn.com
