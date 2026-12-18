@@ -1879,14 +1879,14 @@ operatorswiki_autoredirect:
   redirect: operators.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+osdevwiki_autoredirect:
+  url: osdev.miraheze.org
+  redirect: os-dev.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 oscawiki_autoredirect:
   url: osca.miraheze.org
   redirect: osca.avid.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-osdevwiki_autoredirect:
-  url: osdev.miraheze.org
-  redirect: osdev.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
 otherkinwiki_autoredirect:

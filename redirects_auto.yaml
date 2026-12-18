@@ -3357,7 +3357,7 @@ oscawiki_autoredirect:
 osdevwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: osdev.wiki
+  redirect: os-dev.wiki
   sslname: miraheze-origin-cert
   url: osdev.miraheze.org
 otdevilwiki_autoredirect:
