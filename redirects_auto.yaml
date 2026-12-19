@@ -618,6 +618,12 @@ bouncingwikiwiki_autoredirect:
   redirect: wiki.gab.pt.eu.org
   sslname: miraheze-origin-cert
   url: bouncingwiki.miraheze.org
+bountywiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-19T14:30:19.623600+00:00'
+  redirect: bountywiki.com
+  sslname: miraheze-origin-cert
+  url: bounty.miraheze.org
 bournescountywiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
