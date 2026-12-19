@@ -486,6 +486,12 @@ beyond40wiki_autoredirect:
   redirect: wiki.freesoftwarecaucus.org
   sslname: miraheze-origin-cert
   url: beyond40.miraheze.org
+bfkwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-19T17:31:12.320123+00:00'
+  redirect: wiki.bloodfla.me
+  sslname: miraheze-origin-cert
+  url: bfk.miraheze.org
 bicisampawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
