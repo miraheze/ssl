@@ -212,6 +212,11 @@ soulframeruwiki_old:
   redirect: soulframeru.wiki
   sslname: miraheze-origin-cert
   ca: Cloudflare
+osdevwiki_old:
+  url: os-dev.wiki
+  redirect: osdev.wiki
+  sslname: miraheze-origin-cert
+  ca: Cloudflare
 allthetropeswiki:
   url: allthetropes.miraheze.org
   redirect: allthetropes.org
@@ -1877,11 +1882,6 @@ omegaspacewiki_autoredirect:
 operatorswiki_autoredirect:
   url: operators.miraheze.org
   redirect: operators.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-osdevwiki_autoredirect:
-  url: osdev.miraheze.org
-  redirect: os-dev.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
 oscawiki_autoredirect:
