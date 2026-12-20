@@ -639,6 +639,11 @@ boombusterwiki_autoredirect:
   redirect: boombuster.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+bountywiki_autoredirect:
+  url: bounty.miraheze.org
+  redirect: bountywiki.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 bournescountywiki_autoredirect:
   url: bournescounty.miraheze.org
   redirect: bournescounty.org
