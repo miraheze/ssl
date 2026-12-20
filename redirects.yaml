@@ -2874,6 +2874,11 @@ blockatewiki_autoredirect:
   redirect: wiki.blockate.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+bfkwiki_autoredirect:
+  url: bfk.miraheze.org
+  redirect: wiki.bloodfla.me
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 aronasknowledgebasewiki_autoredirect:
   url: aronasknowledgebase.miraheze.org
   redirect: wiki.bluearchivewiki.top
