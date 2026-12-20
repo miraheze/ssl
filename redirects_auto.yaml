@@ -387,7 +387,7 @@ b3dwfwiki_autoredirect:
 babelprojectwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: babelproject.salcyeka.com
+  redirect: babel.tvillega.com
   sslname: miraheze-origin-cert
   url: babelproject.miraheze.org
 backroomszhwiki_autoredirect:

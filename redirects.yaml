@@ -551,7 +551,7 @@ avernlandswiki_autoredirect:
   sslname: miraheze-origin-cert
 babelprojectwiki_autoredirect:
   url: babelproject.miraheze.org
-  redirect: babelproject.salcyeka.com
+  redirect: babel.tvillega.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
 badziewawiki_autoredirect:
