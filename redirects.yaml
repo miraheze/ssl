@@ -541,7 +541,7 @@ bqwiki_autoredirect:
   sslname: miraheze-origin-cert
 armlessdetectivewiki_autoredirect:
   url: armlessdetective.miraheze.org
-  redirect: armlessdetective.wiki
+  redirect: armlessdetective.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
 arrelwiki_autoredirect:

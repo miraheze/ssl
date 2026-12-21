@@ -309,7 +309,7 @@ arditiwiki_autoredirect:
 armlessdetectivewiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: armlessdetective.wiki
+  redirect: armlessdetective.org
   sslname: miraheze-origin-cert
   url: armlessdetective.miraheze.org
 aronasknowledgebasewiki_autoredirect:
