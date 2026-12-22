@@ -2354,6 +2354,11 @@ tarheeltalesuncwiki_autoredirect:
   redirect: tarheeltalesunc.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+yollies_corner_team_battleswiki_autoredirect:
+  url: yollies-corner-team-battles.miraheze.org
+  redirect: tb.is-going-to.cyou
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 tdrwikiwiki_autoredirect:
   url: tdrwiki.miraheze.org
   redirect: tdr.wiki
