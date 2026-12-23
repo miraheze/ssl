@@ -3822,6 +3822,12 @@ recaptimesquadwiki_autoredirect:
   redirect: hq.recaptime.dev
   sslname: miraheze-origin-cert
   url: recaptimesquad.miraheze.org
+recevikiwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-23T19:30:17.810878+00:00'
+  redirect: receviki.cc
+  sslname: miraheze-origin-cert
+  url: receviki.miraheze.org
 redstonewiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-17T10:00:13.887581+00:00'
@@ -5190,6 +5196,12 @@ wikimoticawiki_autoredirect:
   redirect: wiki.moticons.net
   sslname: miraheze-origin-cert
   url: wikimotica.miraheze.org
+wikisydneywiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-23T19:30:17.810878+00:00'
+  redirect: wiki.sydney
+  sslname: miraheze-origin-cert
+  url: wikisydney.miraheze.org
 wikitransportwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
