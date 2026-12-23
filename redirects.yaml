@@ -4689,6 +4689,11 @@ fossilfighterswiki_autoredirect:
   redirect: www.fossilfighterswiki.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+grmwikiwiki_autoredirect:
+  url: grmwiki.miraheze.org
+  redirect: www.galacticorderwiki.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 hebammenwikiwiki_autoredirect:
   url: hebammenwiki.miraheze.org
   redirect: www.hebammenwiki.de
