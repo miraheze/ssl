@@ -1584,11 +1584,6 @@ ukrlostmediawikiwiki_autoredirect:
   redirect: lostmedia.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
-lostmediaruwiki_autoredirect:
-  url: lostmediaru.miraheze.org
-  redirect: lostmediawiki.ru
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 lovebulletwiki_autoredirect:
   url: lovebullet.miraheze.org
   redirect: lovebullet.wiki

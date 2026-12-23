@@ -2640,12 +2640,6 @@ lostcitywiki_autoredirect:
   redirect: wiki.garlichq.com
   sslname: miraheze-origin-cert
   url: lostcity.miraheze.org
-lostmediaruwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-08-20T01:29:15.436093+00:00'
-  redirect: lostmediawiki.ru
-  sslname: miraheze-origin-cert
-  url: lostmediaru.miraheze.org
 lotrminecraftmodwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
