@@ -4254,6 +4254,12 @@ solarconquestwiki_autoredirect:
   redirect: wiki.solarconquest.net
   sslname: miraheze-origin-cert
   url: solarconquest.miraheze.org
+somervillewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-23T04:00:28.629620+00:00'
+  redirect: www.somerville.wiki
+  sslname: miraheze-origin-cert
+  url: somerville.miraheze.org
 sonaponawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
