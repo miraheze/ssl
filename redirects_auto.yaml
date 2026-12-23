@@ -2610,6 +2610,12 @@ lindyuniversewiki_autoredirect:
   redirect: www.lindyuniverse.org
   sslname: miraheze-origin-cert
   url: lindyuniverse.miraheze.org
+londonwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-23T21:00:22.895961+00:00'
+  redirect: wiki.london
+  sslname: miraheze-origin-cert
+  url: london.miraheze.org
 longlivethecallwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-25T04:00:17.026112+00:00'
