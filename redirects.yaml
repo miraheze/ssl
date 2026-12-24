@@ -2104,6 +2104,11 @@ realitywiki_autoredirect:
   redirect: realitygame.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+recevikiwiki_autoredirect:
+  url: receviki.miraheze.org
+  redirect: receviki.cc
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 redstonewiki_autoredirect:
   url: redstone.miraheze.org
   redirect: redstonewiki.cn
@@ -4177,6 +4182,11 @@ cocoapowderwiki_autoredirect:
 swarmdustrywiki_autoredirect:
   url: swarmdustry.miraheze.org
   redirect: wiki.swarmdustry.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
+wikisydneywiki_autoredirect:
+  url: wikisydney.miraheze.org
+  redirect: wiki.sydney
   ca: Cloudflare
   sslname: miraheze-origin-cert
 taeswiki_autoredirect:
