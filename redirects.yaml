@@ -3564,6 +3564,11 @@ limaruwiki_autoredirect:
   redirect: wiki.limaru.net
   ca: Cloudflare
   sslname: miraheze-origin-cert
+londonwiki_autoredirect:
+  url: london.miraheze.org
+  redirect: wiki.london
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 newworldswiki_autoredirect:
   url: newworlds.miraheze.org
   redirect: wiki.loonietick.com
