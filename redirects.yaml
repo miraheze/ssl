@@ -4844,6 +4844,11 @@ shulchanaruchwiki_autoredirect:
   redirect: www.shulchan-aruch.co.il
   ca: Cloudflare
   sslname: miraheze-origin-cert
+somervillewiki_autoredirect:
+  url: somerville.miraheze.org
+  redirect: www.somerville.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 thecollapsingwavewiki_autoredirect:
   url: thecollapsingwave.miraheze.org
   redirect: www.thecollapsingwave.com
