@@ -5202,6 +5202,12 @@ wikiheraldwiki_autoredirect:
   redirect: wiki.heraldique.net
   sslname: miraheze-origin-cert
   url: wikiherald.miraheze.org
+wikimericawiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-24T07:00:27.588965+00:00'
+  redirect: wikimerica.org
+  sslname: miraheze-origin-cert
+  url: wikimerica.miraheze.org
 wikimoticawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
