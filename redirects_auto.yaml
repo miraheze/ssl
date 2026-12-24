@@ -18,6 +18,12 @@
   redirect: wiki.18t.rip
   sslname: miraheze-origin-cert
   url: 18trip.miraheze.org
+2b2tccwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-24T16:00:22.271957+00:00'
+  redirect: wiki.2b2t.cc
+  sslname: miraheze-origin-cert
+  url: 2b2tcc.miraheze.org
 2p1jwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
