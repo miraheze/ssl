@@ -2649,6 +2649,11 @@ eastwikiwiki_autoredirect:
   redirect: wiki.18t.rip
   ca: Cloudflare
   sslname: miraheze-origin-cert
+2b2tccwiki_autoredirect:
+  url: 2b2tcc.miraheze.org
+  redirect: wiki.2b2t.cc
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 2p1jwiki_autoredirect:
   url: 2p1j.miraheze.org
   redirect: wiki.2p1j.org
