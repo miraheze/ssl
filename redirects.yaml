@@ -3699,6 +3699,11 @@ namowiki_autoredirect:
   redirect: wiki.namoalliance.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+nanonawiki_autoredirect:
+  url: nanona.miraheze.org
+  redirect: wiki.nanona.me
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 narutodestinationwiki_autoredirect:
   url: narutodestination.miraheze.org
   redirect: wiki.naruto-destination.de
