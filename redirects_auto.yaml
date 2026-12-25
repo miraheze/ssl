@@ -162,12 +162,6 @@ amplicitywiki_autoredirect:
   redirect: wiki.amplicity.fr
   sslname: miraheze-origin-cert
   url: amplicity.miraheze.org
-amusementparkarchiveswiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: www.amusementparkarchives.com
-  sslname: miraheze-origin-cert
-  url: amusementparkarchives.miraheze.org
 anarwikiwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -1428,12 +1422,6 @@ electrochemistrywiki_autoredirect:
   redirect: alka-initiative.com
   sslname: miraheze-origin-cert
   url: electrochemistry.miraheze.org
-elementalchaoswikiwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: ecwiki.org
-  sslname: miraheze-origin-cert
-  url: elementalchaoswiki.miraheze.org
 elgeiswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -1542,12 +1530,6 @@ estforwiki_autoredirect:
   redirect: wiki.estfor.com
   sslname: miraheze-origin-cert
   url: estfor.miraheze.org
-etherealwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: wiki.ethereal.mov
-  sslname: miraheze-origin-cert
-  url: ethereal.miraheze.org
 eupharoswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-04T21:30:14.911506+00:00'
@@ -3192,12 +3174,6 @@ nonciclopediawiki_autoredirect:
   redirect: nonciclopedia.org
   sslname: miraheze-origin-cert
   url: nonciclopedia.miraheze.org
-nonerevwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-10-09T14:30:22.137654+00:00'
-  redirect: wiki.nonerev.de
-  sslname: miraheze-origin-cert
-  url: nonerev.miraheze.org
 noobcraftwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-01T17:00:18.963029+00:00'
@@ -3342,12 +3318,6 @@ omniversaliswiki_autoredirect:
   redirect: en.omniversalis.org
   sslname: miraheze-origin-cert
   url: omniversalis.miraheze.org
-oneclickerwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: www.dfclicker.wiki
-  sslname: miraheze-origin-cert
-  url: oneclicker.miraheze.org
 openhatchwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -3510,12 +3480,6 @@ phoenixguardwiki_autoredirect:
   redirect: wiki.phoenixguard.org
   sslname: miraheze-origin-cert
   url: phoenixguard.miraheze.org
-pickaxegamewiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: pickaxe.showierdata.xyz
-  sslname: miraheze-origin-cert
-  url: pickaxegame.miraheze.org
 pinmasterwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -4254,12 +4218,6 @@ smpearthpublicwiki_autoredirect:
   redirect: wiki.smpearth.com
   sslname: miraheze-origin-cert
   url: smpearthpublic.miraheze.org
-snowvalleywiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-08-13T22:00:14.013979+00:00'
-  redirect: wiki.voltsec.xyz
-  sslname: miraheze-origin-cert
-  url: snowvalley.miraheze.org
 snxyzmetawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -5106,12 +5064,6 @@ wareranlwiki_autoredirect:
   redirect: wiki.wareranl.nl
   sslname: miraheze-origin-cert
   url: wareranl.miraheze.org
-warhammer40kwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: warhammer40kturkiye.wiki
-  sslname: miraheze-origin-cert
-  url: warhammer40k.miraheze.org
 warlordswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'

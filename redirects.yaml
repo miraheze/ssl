@@ -934,11 +934,6 @@ echoversewiki_autoredirect:
   redirect: echoverse.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
-elementalchaoswikiwiki_autoredirect:
-  url: elementalchaoswiki.miraheze.org
-  redirect: ecwiki.org
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 edapediawiki_autoredirect:
   url: edapedia.miraheze.org
   redirect: edapedia.net
@@ -1969,11 +1964,6 @@ duetnightabysswiki_autoredirect:
   redirect: phoxhunters.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
-pickaxegamewiki_autoredirect:
-  url: pickaxegame.miraheze.org
-  redirect: pickaxe.showierdata.xyz
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 pixelbladewiki_autoredirect:
   url: pixelblade.miraheze.org
   redirect: pixelblade.wiki
@@ -2624,11 +2614,6 @@ wakefieldmarswiki_autoredirect:
   redirect: wakefieldinstitute.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-warhammer40kwiki_autoredirect:
-  url: warhammer40k.miraheze.org
-  redirect: warhammer40kturkiye.wiki
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 wayhavenwiki_autoredirect:
   url: wayhaven.miraheze.org
   redirect: wayhaven.wiki
@@ -3167,11 +3152,6 @@ ercavawiki_autoredirect:
 estforwiki_autoredirect:
   url: estfor.miraheze.org
   redirect: wiki.estfor.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-etherealwiki_autoredirect:
-  url: ethereal.miraheze.org
-  redirect: wiki.ethereal.mov
   ca: Cloudflare
   sslname: miraheze-origin-cert
 eupharoswiki_autoredirect:
@@ -3752,11 +3732,6 @@ nirminiwiki_autoredirect:
 chroniiwiki_autoredirect:
   url: chronii.miraheze.org
   redirect: wiki.nojufe.de
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-nonerevwiki_autoredirect:
-  url: nonerev.miraheze.org
-  redirect: wiki.nonerev.de
   ca: Cloudflare
   sslname: miraheze-origin-cert
 noobcraftwiki_autoredirect:
@@ -4364,11 +4339,6 @@ verditewiki_autoredirect:
   redirect: wiki.verdite.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
-snowvalleywiki_autoredirect:
-  url: snowvalley.miraheze.org
-  redirect: wiki.voltsec.xyz
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 angelsandacornswiki_autoredirect:
   url: angelsandacorns.miraheze.org
   redirect: wiki.vorbe.cc
@@ -4614,11 +4584,6 @@ aistatehubwiki_autoredirect:
   redirect: www.aistatehub.eu
   ca: Cloudflare
   sslname: miraheze-origin-cert
-amusementparkarchiveswiki_autoredirect:
-  url: amusementparkarchives.miraheze.org
-  redirect: www.amusementparkarchives.com
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
 archaeomysticismwiki_autoredirect:
   url: archaeomysticism.miraheze.org
   redirect: www.archaeomysticism.com
@@ -4672,11 +4637,6 @@ crunktropoliswiki_autoredirect:
 cypherwiki_autoredirect:
   url: cypher.miraheze.org
   redirect: www.cypherintl.org
-  ca: Cloudflare
-  sslname: miraheze-origin-cert
-oneclickerwiki_autoredirect:
-  url: oneclicker.miraheze.org
-  redirect: www.dfclicker.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
 documentopublicowiki_autoredirect:
