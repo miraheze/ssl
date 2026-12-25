@@ -4524,6 +4524,11 @@ fishwikiwiki_autoredirect:
   redirect: wikifish.net
   ca: Cloudflare
   sslname: miraheze-origin-cert
+wikimericawiki_autoredirect:
+  url: wikimerica.miraheze.org
+  redirect: wikimerica.org
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 mortiawiki_autoredirect:
   url: mortia.miraheze.org
   redirect: wikiofmortia.powerikun.com
