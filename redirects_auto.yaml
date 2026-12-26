@@ -1530,6 +1530,12 @@ estforwiki_autoredirect:
   redirect: wiki.estfor.com
   sslname: miraheze-origin-cert
   url: estfor.miraheze.org
+etherealwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-26T18:00:27.793812+00:00'
+  redirect: wiki.ethereal.mov
+  sslname: miraheze-origin-cert
+  url: ethereal.miraheze.org
 eupharoswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-04T21:30:14.911506+00:00'
