@@ -3159,6 +3159,11 @@ estforwiki_autoredirect:
   redirect: wiki.estfor.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+etherealwiki_autoredirect:
+  url: ethereal.miraheze.org
+  redirect: wiki.ethereal.mov
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 eupharoswiki_autoredirect:
   url: eupharos.miraheze.org
   redirect: wiki.eupharos.com
