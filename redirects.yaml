@@ -2614,6 +2614,11 @@ wakefieldmarswiki_autoredirect:
   redirect: wakefieldinstitute.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+waterworldwiki_autoredirect:
+  url: waterworld.miraheze.org
+  redirect: waterworld.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 wayhavenwiki_autoredirect:
   url: wayhaven.miraheze.org
   redirect: wayhaven.wiki
