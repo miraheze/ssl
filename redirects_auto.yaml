@@ -246,6 +246,12 @@ apatternlibrarywiki_autoredirect:
   redirect: patternlibrary.austinstorm.com
   sslname: miraheze-origin-cert
   url: apatternlibrary.miraheze.org
+aphmauwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-28T12:30:17.567631+00:00'
+  redirect: aphmau.wiki
+  sslname: miraheze-origin-cert
+  url: aphmau.miraheze.org
 apollotvwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
