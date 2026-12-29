@@ -3780,6 +3780,12 @@ railannouncementswiki_autoredirect:
   redirect: wiki.railannouncements.co.uk
   sslname: miraheze-origin-cert
   url: railannouncements.miraheze.org
+raininteractivewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-29T16:30:19.947867+00:00'
+  redirect: www.rain.nosad.dev
+  sslname: miraheze-origin-cert
+  url: raininteractive.miraheze.org
 rainversewiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-08-20T01:29:15.436093+00:00'
