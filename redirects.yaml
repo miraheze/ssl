@@ -524,6 +524,11 @@ antipsywiki_autoredirect:
   redirect: antipsywiki.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+aphmauwiki_autoredirect:
+  url: aphmau.miraheze.org
+  redirect: aphmau.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 arceniawiki_autoredirect:
   url: arcenia.miraheze.org
   redirect: arceniawiki.doughhearts.com
