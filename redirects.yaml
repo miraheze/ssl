@@ -1619,6 +1619,11 @@ maillewiki_autoredirect:
   redirect: maille.wiki
   ca: Cloudflare
   sslname: miraheze-origin-cert
+playvortexwiki_autoredirect:
+  url: playvortex.miraheze.org
+  redirect: main.playvortex.wiki
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 maplewikivnwiki_autoredirect:
   url: maplewikivn.miraheze.org
   redirect: maplewiki.io.vn
