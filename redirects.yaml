@@ -4829,6 +4829,11 @@ radsportrostockwiki_autoredirect:
   redirect: www.radsportrostock.de
   ca: Cloudflare
   sslname: miraheze-origin-cert
+raininteractivewiki_autoredirect:
+  url: raininteractive.miraheze.org
+  redirect: www.rain.nosad.dev
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 nrcwiki_autoredirect:
   url: nrc.miraheze.org
   redirect: www.rocopedia.org
