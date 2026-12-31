@@ -3690,6 +3690,12 @@ projectsekaiwiki_autoredirect:
   redirect: www.sekaipedia.org
   sslname: miraheze-origin-cert
   url: projectsekai.miraheze.org
+pronounpalacewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-31T21:00:20.612954+00:00'
+  redirect: wiki.pronounpalace.com
+  sslname: miraheze-origin-cert
+  url: pronounpalace.miraheze.org
 prunylandiawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
