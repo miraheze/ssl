@@ -5370,6 +5370,12 @@ yokaiwatchwiki_autoredirect:
   redirect: yokaiwatchwiki.com
   sslname: miraheze-origin-cert
   url: yokaiwatch.miraheze.org
+yolkostanwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-31T16:30:15.044460+00:00'
+  redirect: wiki.yolkostan.pp.ua
+  sslname: miraheze-origin-cert
+  url: yolkostan.miraheze.org
 yollies_corner_team_battleswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-12-21T11:00:21.199821+00:00'
