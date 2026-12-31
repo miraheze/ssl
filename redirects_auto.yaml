@@ -1968,6 +1968,12 @@ goliathretwiki_autoredirect:
   redirect: wiki.goliathret.dev
   sslname: miraheze-origin-cert
   url: goliathret.miraheze.org
+goobrincwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2026-12-31T23:30:13.338369+00:00'
+  redirect: wiki.goobrinc.tech
+  sslname: miraheze-origin-cert
+  url: goobrinc.miraheze.org
 googleballswikiwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
