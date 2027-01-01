@@ -4484,6 +4484,11 @@ yeolandwiki_autoredirect:
   redirect: wiki.yeoland.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+yolkostanwiki_autoredirect:
+  url: yolkostan.miraheze.org
+  redirect: wiki.yolkostan.pp.ua
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 yonicstudioswiki_autoredirect:
   url: yonicstudios.miraheze.org
   redirect: wiki.yonicstudios.com
