@@ -1214,6 +1214,11 @@ fromsoftwikiwiki_autoredirect:
   redirect: fromsoftwiki.org
   ca: Cloudflare
   sslname: miraheze-origin-cert
+frostbytewiki_autoredirect:
+  url: frostbyte.miraheze.org
+  redirect: frostbyte.guide
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 touhouplushwiki_autoredirect:
   url: touhouplush.miraheze.org
   redirect: fumo.wiki
