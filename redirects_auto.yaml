@@ -4020,6 +4020,12 @@ rwbmodswiki_autoredirect:
   redirect: wiki.worldbuilding.network
   sslname: miraheze-origin-cert
   url: rwbmods.miraheze.org
+rxmlsianwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2027-01-01T18:30:17.999680+00:00'
+  redirect: wiki.rxmlsia.fyi
+  sslname: miraheze-origin-cert
+  url: rxmlsian.miraheze.org
 s0urceiowiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
