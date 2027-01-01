@@ -29,32 +29,12 @@ wwwwikitideredirect:
   redirect: 'miraheze.org'
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
-dpl3wiki:
-  url: 'dpl3.wikitide.org'
-  redirect: 'dpl4.wikitide.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-wwwallthetropes:
-  url: 'www.allthetropes.org'
-  redirect: 'allthetropes.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-mirahezecom:
-  url: 'miraheze.com'
-  redirect: 'meta.miraheze.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
 piwik:
   url: 'piwik.miraheze.org'
   redirect: 'matomo.miraheze.org'
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
   hsts: 'strict'
-wikithesimswikicom:
-  url: 'wiki.thesimswiki.com'
-  redirect: 'www.thesimswiki.com'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
 simswiki:
   url: 'sims.miraheze.org'
   redirect: 'www.thesimswiki.com'
@@ -73,156 +53,11 @@ statuswtredirect:
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
   hsts: 'strict'
-commonswikiwiki:
-  url: 'commonswiki.miraheze.org'
-  redirect: 'commons.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-portalsofphereoncomredir:
-  url: 'portalsofphereon.com'
-  redirect: 'www.portalsofphereon.com'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-uncyclopediakrwiki:
-  url: 'uncyclopediakr.miraheze.org'
-  redirect: 'truth.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-wwwpublictestwikicom:
-  url: 'www.publictestwiki.com'
-  redirect: 'publictestwiki.com'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-iceriaorg:
-  url: 'iceria.org'
-  redirect: 'www.iceria.org'
-  sslname: 'miraheze-origin-cert'
-christipedianl:
-  url: 'christipedia.nl'
-  redirect: 'www.christipedia.nl'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-rothwellleedscouk:
-  url: 'rothwell-leeds.co.uk'
-  redirect: 'www.rothwell-leeds.co.uk'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-reviwikiinfo:
-  url: 'reviwiki.info'
-  redirect: 'revi.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-puzzleswiki:
-  url: 'puzzles.wiki'
-  redirect: 'www.puzzles.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwethenewiki:
-  url: 'www.ethene.wiki'
-  redirect: 'ethene.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwglitchcity:
-  url: 'www.glitchcity.wiki'
-  redirect: 'glitchcity.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwlgbtqiawiki:
-  url: 'www.lgbtqia.wiki'
-  redirect: 'lgbtqia.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwrosettacodeorg:
-  url: 'www.rosettacode.org'
-  redirect: 'rosettacode.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-acuralegendredirect:
-  url: 'www.acuralegendwiki.org'
-  redirect: 'acuralegendwiki.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-avidwikiredirect:
-  url: 'avid.wiki'
-  redirect: 'www.avid.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwkingdomwaywiki:
-  url: 'www.kingdomway.wiki'
-  redirect: 'kingdomway.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwrctwiki:
-  url: 'www.rct.wiki'
-  redirect: 'rct.wiki'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwwikimomaart:
-  url: 'www.wikimoma.art'
-  redirect: 'wikimoma.art'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwmarakyhbuorg:
-  url: 'www.marakyhbu.org'
-  redirect: 'marakyhbu.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
 wwwarchive13org:
   url: 'archive13.org'
   redirect: 'www.archive13.org'
   ca: 'Cloudflare'
   sslname: 'miraheze-origin-cert'
-enwikianimalroyalecom:
-  url: 'en.wiki.animalroyale.com'
-  redirect: 'wiki.animalroyale.com'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwheavyironmoddingorg:
-  url: 'www.heavyironmodding.org'
-  redirect: 'heavyironmodding.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-mappingwikiorg:
-  url: 'mappingwiki.org'
-  redirect: 'en.mappingwiki.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-wwwjrpstudioswiki:
-  url: 'www.jrpstudios.wiki'
-  redirect: 'jrpstudios.wiki'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-wwwgreywoodbaycom:
-  url: 'www.greywoodbay.com'
-  redirect: 'greywoodbay.com'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-wwwburnoutwiki:
-  url: 'www.burnout.wiki'
-  redirect: 'burnout.wiki'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-wwwmwcosmoscom:
-  url: 'www.mwcosmos.com'
-  redirect: 'mwcosmos.com'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-soulframeruwiki_old:
-  url: 'wiki.soulframeru.com'
-  redirect: 'soulframeru.wiki'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-osdevwiki_old:
-  url: 'os-dev.wiki'
-  redirect: 'osdev.wiki'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-# *.miraheze.org/*.wikitide.org to wiki custom domains redirects
-# Removed due to T15283
-# Entries that involve wikitide.org or has other manual redirect entries (e.g. www) are kept
-# because the bot does not auto-generate them.
 allthetropeswiki:
   url: 'allthetropes.miraheze.org'
   redirect: 'allthetropes.org'
@@ -257,12 +92,6 @@ wwwredirect:
   redirect: 'miraheze.org'
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
-wikimiraheze:
-  url: 'wiki.miraheze.org'
-  redirect: 'meta.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
 donateredirect:
   url: 'donate.miraheze.org'
   path_redirects:
@@ -270,137 +99,6 @@ donateredirect:
   sslname: 'miraheze-origin-cert'
   ca: 'Cloudflare'
   hsts: 'strict'
-closinglogos:
-  url: 'closinglogosgroup.miraheze.org'
-  redirect: 'avid.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-templatewiki:
-  url: 'template.miraheze.org'
-  redirect: 'dev.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-thelangyalist_redirect:
-  url: 'thelangyalist.miraheze.org'
-  redirect: 'nirvanainfire.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-japanesefeaturephones_redirect:
-  url: 'japanesefeaturephones.miraheze.org'
-  redirect: 'keitaiwiki.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-gundamwikitide:
-  url: 'gundam.wikitide.com'
-  redirect: 'gwiki.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-bordrrevivedwiki:
-  url: 'bordrrevived.miraheze.org'
-  redirect: 'fraudulentfrontera.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-antonballwiki:
-  url: 'antonball.miraheze.org'
-  redirect: 'summitpedia.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-ultiblocksredir:
-  url: 'ultiblocks.miraheze.org'
-  redirect: 'ampmod.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-fashiondreamer_redirect:
-  url: 'fashiondreamer.miraheze.org'
-  redirect: 'fashiondreamerwiki.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-skibiditoiletwiki_redirect:
-  url: 'skibiditoiletwiki.miraheze.org'
-  redirect: 'skibiditoilet.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-apstverse_redirect:
-  url: 'apstverse.miraheze.org'
-  redirect: 'apstrackt.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-planecrazywikiwiki_redirect:
-  url: 'planecrazywiki.miraheze.org'
-  redirect: 'planecrazy.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-arsenalrobloxwiki_redirect:
-  url: 'arsenalrobloxwiki.miraheze.org'
-  redirect: 'arsenal.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-jbcstudioswiki_redirect:
-  url: 'jbcstudios.miraheze.org'
-  redirect: 'itemasylum.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-robloxitemasylumwiki_redirect:
-  url: 'robloxitemasylum.miraheze.org'
-  redirect: 'itemasylum.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-zhpolandballwiki_redirect:
-  url: 'zhpolandball.miraheze.org'
-  redirect: 'bolanqiu.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-robloxblocktaleswiki_redirect:
-  url: 'robloxblocktales.miraheze.org'
-  redirect: 'blocktales.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-infinitecultivationworldwiki_redirect:
-  url: 'infinitecultivationworld.miraheze.org'
-  redirect: 'cultivationworld.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-reversebridgerobloxwiki_redirect:
-  url: 'reversebridgeroblox.miraheze.org'
-  redirect: 'reversebridge.miraheze.org'
-  sslname: 'miraheze-origin-cert'
-  ca: 'Cloudflare'
-  hsts: 'strict'
-# orain.org to miraheze.org wiki redirects
-allthetropesorain:
-  url: 'allthetropes.orain.org'
-  redirect: 'allthetropes.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-poserdazfreebiessorain:
-  url: 'poserdazfreebies.orain.org'
-  redirect: 'poserdazfreebies.miraheze.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-isvwikiorain:
-  url: 'isv.orain.org'
-  redirect: 'isv.miraheze.org'
-  ca: 'Cloudflare'
-  sslname: 'miraheze-origin-cert'
-# Phorge redirects
 phorge:
   url: 'phorge.miraheze.org'
   redirect: 'issue-tracker.miraheze.org'
