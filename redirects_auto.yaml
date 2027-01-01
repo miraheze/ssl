@@ -4074,6 +4074,12 @@ sagan4wiki_autoredirect:
   redirect: meta.sagan4.org
   sslname: miraheze-origin-cert
   url: sagan4.miraheze.org
+samandmaxwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2027-01-01T22:30:13.682176+00:00'
+  redirect: samandmax.wiki
+  sslname: miraheze-origin-cert
+  url: samandmax.miraheze.org
 samskritavyakaranamwiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
