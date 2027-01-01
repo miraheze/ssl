@@ -3919,6 +3919,11 @@ projectdiablo2wiki_autoredirect:
   redirect: wiki.projectdiablo2.com
   ca: Cloudflare
   sslname: miraheze-origin-cert
+pronounpalacewiki_autoredirect:
+  url: pronounpalace.miraheze.org
+  redirect: wiki.pronounpalace.com
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 classicrpwiki_autoredirect:
   url: classicrp.miraheze.org
   redirect: wiki.prtcy.com
