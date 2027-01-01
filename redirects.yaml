@@ -3349,6 +3349,11 @@ goliathretwiki_autoredirect:
   redirect: wiki.goliathret.dev
   ca: Cloudflare
   sslname: miraheze-origin-cert
+goobrincwiki_autoredirect:
+  url: goobrinc.miraheze.org
+  redirect: wiki.goobrinc.tech
+  ca: Cloudflare
+  sslname: miraheze-origin-cert
 googleballswikiwiki_autoredirect:
   url: googleballswiki.miraheze.org
   redirect: wiki.googleballs.com
