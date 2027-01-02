@@ -1758,12 +1758,6 @@ foodnotbombswiki_autoredirect:
   redirect: www.foodnotbombs.wiki
   sslname: miraheze-origin-cert
   url: foodnotbombs.miraheze.org
-forecastingwiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: forecasting.wiki
-  sslname: miraheze-origin-cert
-  url: forecasting.miraheze.org
 formzerowiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-23T07:30:17.468894+00:00'
@@ -1932,12 +1926,6 @@ gimkitwiki_autoredirect:
   redirect: gimkit.wiki
   sslname: miraheze-origin-cert
   url: gimkit.miraheze.org
-gincanawiki_autoredirect:
-  ca: Cloudflare
-  first_seen: '2026-07-17T13:23:06.331041+00:00'
-  redirect: gincana.wiki
-  sslname: miraheze-origin-cert
-  url: gincana.miraheze.org
 glitchpediawiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
@@ -4908,6 +4896,12 @@ typeswiki_autoredirect:
   redirect: typedia.org
   sslname: miraheze-origin-cert
   url: types.miraheze.org
+tyrillymwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2027-01-02T00:00:20.030076+00:00'
+  redirect: wiki.tyrillym.org
+  sslname: miraheze-origin-cert
+  url: tyrillym.miraheze.org
 uavolunteerresourceswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
