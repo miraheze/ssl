@@ -5454,6 +5454,12 @@ zeroerawiki_autoredirect:
   redirect: zeroera.wiki
   sslname: miraheze-origin-cert
   url: zeroera.miraheze.org
+zestcreativewiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2027-01-02T02:00:19.706338+00:00'
+  redirect: wiki.zestmc.co.uk
+  sslname: miraheze-origin-cert
+  url: zestcreative.miraheze.org
 zhdoorswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-09-04T14:30:14.862342+00:00'
