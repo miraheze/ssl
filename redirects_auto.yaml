@@ -360,6 +360,12 @@ autocountwiki_autoredirect:
   redirect: wiki.autocountsoft.com
   sslname: miraheze-origin-cert
   url: autocount.miraheze.org
+averageplategaemwiki_autoredirect:
+  ca: Cloudflare
+  first_seen: '2027-01-02T13:30:15.916154+00:00'
+  redirect: averageplategaem.com
+  sslname: miraheze-origin-cert
+  url: averageplategaem.miraheze.org
 avernlandswiki_autoredirect:
   ca: Cloudflare
   first_seen: '2026-07-17T13:23:06.331041+00:00'
